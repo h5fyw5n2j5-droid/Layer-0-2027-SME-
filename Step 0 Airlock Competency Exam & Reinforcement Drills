@@ -1,0 +1,157 @@
+# Step 0 Airlock Competency Exam & Reinforcement Drills (`v1.1`)
+
+**Open-Source Assessment (`CC BY 4.0`)** • **Vendor-Neutral Operational Baseline**
+
+> **AI Authorship Disclaimer:** The final text of this assessment was generated using **Gemini Carbon**, directed, reviewed, and structured by the author. Please review, adapt, and verify all technical and compliance details against your own operational needs.
+
+## How This Assessment Works
+
+This assessment pairs a **high-friction 20-question scenario exam** with a **Reinforcement Micro-Drill loop** so candidates cannot pass by guesswork or rote memorization.
+
+### Rules
+1. **100% Pass Bar (`20 / 20`):** Every item tests real operational trade-offs—security boundaries, grounded sources, compound error math, ledger firewalls, anti-deflection habits, authorship, and scope limits.
+2. **One Blind Correction (`19 / 20`):** If you finish with **19 / 20**, you get **one single correction attempt**—**without being told which question number was missed**. Audit your answers against the blueprint, identify the single mismatch yourself, and submit one update (`Q# = Option`).
+3. **Reinforcement Micro-Drills (For Any Missed Question):** Before taking your blind retry, complete the matching **Reinforcement Micro-Drill** for any missed question. State **what action you take** and **why it protects the system** in your own words.
+
+---
+
+## Part 1: 20-Question High-Friction Scenario Exam
+
+ 1. **OAuth vs. Open-Market Integrations:** A team uses Atlassian for project tracking and Xero for accounting while running Google Workspace. A staff member wants to set third-party OAuth to "Unrestricted" for two weeks so new tools connect without friction, then lock it back down later. What is the right call?
+
+    * **A)** Keep third-party OAuth restricted by default and explicitly allow-list vetted apps (such as Atlassian and Xero) after checking requested scopes.
+
+    * **B)** Open OAuth temporarily for two weeks so staff can test tools freely, then run an access audit at the end of Day 14.
+
+ 2. **Super Admin Lockout & Recovery:** An owner sets up Passkeys on their main laptop, puts printed 8-digit backup codes in a locked filing cabinet at home, and sets a personal external email as recovery—but skips setting a second 2SV method on their phone because they always carry that laptop. What is the risk?
+
+    * **A)** None—a Passkey on the primary laptop plus physical backup codes and an external recovery email already covers sign-in continuity.
+
+    * **B)** If the primary laptop is lost, damaged, or locked out during travel, relying on a single device without a secondary prompt/key creates avoidable friction during recovery.
+
+ 3. **Credential Custody Under Time Pressure:** You are 15 minutes from finishing a 3-hour on-site session, and the owner has to leave for an urgent site call before finishing OAuth allow-listing. They offer their Super Admin password so you can finish tonight from your office. How do you respond?
+
+    * **A)** Decline taking the password; either complete it live before they step out or schedule a short follow-up window on their session/scoped access without storing credentials.
+
+    * **B)** Take the password in writing, complete OAuth allow-listing tonight, and confirm completion by email without retaining the password afterward.
+
+ 4. **Shared Drive vs. Restricted Folder Visibility:** A project coordinator has access to a Shared Drive containing SOPs and pricing, but has **no** permission on a *Restricted* HR & Compensation folder. They ask a grounded side-panel assistant about salary bands and disciplinary templates. What happens?
+
+    * **A)** The assistant summarizes salary bands at a high level without linking the source files, since it operates at the workspace level.
+
+    * **B)** Access enforcement respects the signed-in user's permissions—restricted files outside their access remain unavailable to them.
+
+ 5. **Rapid Offboarding Edge Case:** A contractor with heavy email and Shared Drive history is let go at 4:45 PM. A junior admin suggests deleting the account immediately so the license is freed for tomorrow's new hire. Why is that risky?
+
+    * **A)** Deleting immediately can disrupt historical account ownership/auditability; suspending the user and revoking active sessions stops access fast while preserving records.
+
+    * **B)** Deleting immediately is fine as long as you reassign Drive files first—email history is automatically archived in the admin console.
+
+ 6. **Shadow AI Amnesty With Repeat Offenders:** During the Day 1 Amnesty briefing, a team lead admits they have been pasting weekly client schedules into a free consumer AI tool for three months to format rosters faster. What is the right move?
+
+    * **A)** Thank them under Amnesty, show how to format the roster safely inside the governed commercial tenant using approved/grounded tools, and set the forward rule against consumer tools.
+
+    * **B)** Tell them they can keep using the consumer tool for non-sensitive rosters as long as client surnames are replaced with initials.
+
+ 7. **Outdated Source Doc in Grounded Notebook:** A sales rep asks a grounded `NotebookLM` assistant about current deposit terms and gets a cited answer pointing to a **2024 price/terms PDF** still sitting in the source list alongside the **2026 terms**. What does this show?
+
+    * **A)** Grounded assistants always weight newer dates automatically, so the citation must just be a display quirk.
+
+    * **B)** Citations prove *which* source was used—stale documents in the source set will surface outdated rules unless superseded files are removed or updated.
+
+ 8. **Copy-Paste Ergonomics in Daily Work:** A staff member uses a governed commercial workspace but keeps copying sensitive client emails into a separate public AI tab because they find the side panel slower for long threads. What is the issue?
+
+    * **A)** Moving outside the governed workflow/session creates copy-paste sprawl and increases the chance of pasting into an unvetted or non-governed context.
+
+    * **B)** There is no security difference as long as the staff member is logged into their corporate email in another browser window.
+
+ 9. **Compound Error Math in Multi-Step Chains:** Suppose a proposed workflow chains **6 independent probabilistic steps**, each with $95\%$ per-step reliability. What is the approximate end-to-end reliability, and what does it imply?
+
+    * **A)** Roughly $73.5\%$ ($0.95^6 \approx 0.735$), meaning roughly 1 in 4 runs can fail along the chain—keep human sign-off and deterministic checks at critical gates.
+
+    * **B)** Roughly $95\%$, because high-reliability steps reinforce one another when run in sequence.
+
+10. **Ledger Firewall vs. Invoice Extraction:** An ops coordinator wants an AI workflow to read supplier PDFs, calculate GST/tax totals, and post bills directly into the accounting ledger every evening, subject to a weekly manager spot-check. Why does Step 0 Airlock reject this?
+
+    * **A)** Accounting ledgers require deterministic calculation and explicit human sign-off before posting—not probabilistic model math with delayed spot-checks.
+
+    * **B)** AI should never touch supplier PDFs at all, even when extracting text into a staging sheet for human review.
+
+11. **`[Quick Hold]` vs. Friction on an Active Thread:** A client has already pushed back twice on a timeline delay and replies sharply asking why their job hasn't started. A staff member drafts a `🟨` Yellow Paper `[Quick Hold]` saying *"Checking with ops, will update by 5 PM."* What should change?
+
+    * **A)** Keep the `🟨` `[Quick Hold]`—a 5 PM timestamp makes any delay polite and structured.
+
+    * **B)** Drop the `🟨` smoke signal and avoid hiding behind a hold on an active friction thread; take direct human ownership via a call or a genuine, non-templated reply.
+
+12. **One-Hold Limit Enforcement:** You sent a `[Quick Hold]` at 10:00 AM promising a proper answer by 1:00 PM, but an urgent site issue runs until 2:30 PM. What does the Anti-Deflection Rule call for?
+
+    * **A)** Send a second `[Quick Hold]` at 12:55 PM pushing the reply to 5:00 PM so you don't miss your window.
+
+    * **B)** Honor the One-Hold Limit: do not chain a second hold—either deliver the proper reply/call as promised or call directly to own the slip.
+
+13. **Tier 2 Sheet Taxonomy & `Missing Info`:** A new intake Sheet uses freeform typing for inquiry types and leaves missing phone numbers blank without a flag, causing staff to chase incomplete jobs later. How do you fix the design?
+
+    * **A)** Add fixed Data Validation dropdown categories plus an explicit `Missing Info` check before human review and downstream entry.
+
+    * **B)** Keep freeform typing so staff can invent new categories on the fly, and ask AI to categorize rows once a month.
+
+14. **One-Shot Steelman & Loudest Voice Bias:** In a team meeting to fix late job handovers, one senior person writes a long, persuasive pitch while quieter field staff give short notes. How does the One-Shot Steelman help?
+
+    * **A)** It converts raw 3-minute submissions into a uniform 4-line brief (**Core Mechanism**, **Bottleneck Solved**, **Key Catch/Trade-Off**, **48-Hour Low-Cost Test**) so ideas are compared on merit before a 20-minute discussion.
+
+    * **B)** It votes automatically on the longest submission so the most detailed proposal wins without debate.
+
+15. **90-Day Freeze vs. "Just One Zap/Script":** It is Day 24 of the 90-day stabilization window. A team member asks to wire up an automated background trigger to auto-send client status emails whenever a Sheet status changes. What is the right call?
+
+    * **A)** Hold off—keep workflows human-triggered during the 90-day stabilization window so core habits and review gates settle before building automations (Volume II).
+
+    * **B)** Turn it on since it only touches status emails and saves typing time immediately.
+
+16. **Yellow Paper (`🟨`) & Authorship Drift:** Someone suggests setting up an automated script to swap email openers, sign-offs, and `🟨` markers dynamically every day so messages feel varied without manual effort. Why does this conflict with Appendix D?
+
+    * **A)** Automated randomization creates synthetic variance rather than genuine human authorship; Step 0 Airlock uses a **Monthly Manual Refresh** of the Voice Bank so the human stays in deliberate control.
+
+    * **B)** Dynamic daily swapping is ideal because recipients stop noticing patterns in operational emails.
+
+17. **External Client vs. Routine Ops Smoke Signal:** A team uses `🟨 Ops Signal` for routine internal handovers and regular supplier updates. A junior staffer wants to put `🟨 Ops Signal` on a formal contract dispute / fee-refund refusal sent to a new client. What is the right call?
+
+    * **A)** Do **not** use the smoke signal on disputes, sensitive matters, or high-stakes external communication—keep those 100% human-curated and plain.
+
+    * **B)** Use `🟨 Ops Signal` on every outbound email so clients always know which tool drafted it.
+
+18. **Incumbent MSP Boundary During Setup:** During the 3-hour session, the owner asks you to change MX mail-routing records at their domain registrar because their incumbent MSP takes two days to respond. What do you do?
+
+    * **A)** Do not alter incumbent-managed DNS/MX routing unilaterally—document the change needed and coordinate through proper scope/MSP channels.
+
+    * **B)** Change the MX records immediately since the owner gave verbal permission in the room.
+
+19. **Handover Page 2 & Liability Framing:** A business owner reads Page 2 of the As-Built Handover Pack and asks if turning on tenant security controls means they no longer need local endpoint hygiene or internal staff discipline. How do you answer?
+
+    * **A)** Clarify that cloud controls do not replace local device security, physical safe/access discipline, accounting controls, or ongoing human habits—those boundaries sit explicitly on Page 2.
+
+    * **B)** Reassure them that once the 30-minute lockdown is done, device-level habits no longer matter.
+
+20. **Compliance & Policy Scope:** A consultant delivers Step 0 Airlock to a client operating in a regulated sector and says *"This blueprint alone covers all your AI compliance obligations worldwide."* Why is that statement inaccurate?
+
+    * **A)** Step 0 Airlock is a practical operational starting point and must be paired with applicable local AI policies, laws, and qualified professional oversight from the start.
+
+    * **B)** Because the blueprint is open-source under `CC BY 4.0`, it automatically satisfies statutory privacy and sector compliance requirements.
+
+---
+
+## Part 2: Reinforcement Micro-Drills
+
+For any question missed on your first pass, write a short response covering **What You Do** and **Why It Matters** before taking your blind retry:
+
+* **Drill A (Matches Q1–Q5 — Perimeter, OAuth, Identity & Offboarding):** A staff member leaves at 5:00 PM while an unvetted browser extension is still active on their profile and an accounting app needs OAuth access. State your steps for the departing user, the unvetted extension, and the accounting integration, plus why each protects the airlock.
+* **Drill B (Matches Q6–Q8 — Amnesty, Grounded Sources & Ergonomics):** A teammate keeps pasting rough client notes into a free consumer AI tool because they say the company's grounded notebook gave an outdated answer. Explain how you update the source set, uphold Shadow AI Amnesty without letting consumer-tool usage continue, and keep work inside the governed session.
+* **Drill C (Matches Q9–Q10 — Compound Error & Ledger Firewall):** A 4-step automated chain has $95\%$ reliability per step and is proposed to calculate totals and send client invoices automatically. Calculate the approximate compound reliability, explain why automation without human sign-off fails financial governance, and state where deterministic tools and human sign-off sit.
+* **Drill D (Matches Q11–Q12 — `[Quick Hold]` & Anti-Deflection):** You sent one `[Quick Hold]` earlier today and a client now replies frustrated because a deliverable is late. Explain why sending a second `[Quick Hold]` or keeping a `🟨` smoke signal is the wrong move, and state what you do instead.
+* **Drill E (Matches Q13–Q17 — Sheets, Steelman, 90-Day Freeze & Authorship):** Someone wants to add a background automation in Week 3 and auto-randomize daily email phrasing via script. Explain why the 90-day human-triggered freeze exists, why a Monthly Manual Refresh beats automated randomization, and how each rule preserves real human authorship.
+* **Drill F (Matches Q18–Q20 — MSP Boundaries, Handover Scope & Compliance):** A client asks you to modify DNS/MX settings managed by another provider and treat the handover pack as full legal compliance. State the boundary for incumbent infrastructure, what Page 2 covers vs. leaves to local/human discipline, and why professional oversight is required alongside the blueprint.
+
+---
+
+## Part 3: Answer Key (`1–20`)
+
+`1: A` • `2: B` • `3: A` • `4: B` • `5: A` • `6: A` • `7: B` • `8: A` • `9: A` • `10: A` • `11: B` • `12: B` • `13: A` • `14: A` • `15: A` • `16: A` • `17: A` • `18: A` • `19: A` • `20: A`
