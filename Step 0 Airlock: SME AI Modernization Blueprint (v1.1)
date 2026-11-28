@@ -1,0 +1,447 @@
+# Step 0 Airlock: SME AI Modernization Blueprint (`v1.1`)
+
+**Implement Step 0 and Adopt AI With Confidence — 2027**
+
+**Open-Source Standard (`CC BY 4.0`)** • **Vendor-Neutral Operational & Governance Specification** • **Built for Small-to-Medium Enterprises (SMEs) & Independent Field Specialists**
+
+> **Author's Note & Provenance:** This document was designed with the aid of **Gemini Carbon**. Its intention is to make AI adoption approachable, straightforward, and simple to understand by addressing the core priorities surrounding basic privacy practices a business can take in this fast-moving digital era. I present it with humility, respecting that it may not be the perfect blueprint—and recognizing that writing it at this pace and depth would likely not have been possible without the aid of an LLM (**Gemini Carbon**). Constructive improvements and criticism are warmly welcomed via branch. A second volume is planned for release in **February 2027**.
+
+> **License & Zero-Middleman Notice:** Released under **Creative Commons Attribution 4.0 International (`CC BY 4.0`)**. You are free to share, fork, adapt, print, and deliver this standard commercially—on any cloud platform—without paying royalties or platform fees to the author. Independent technicians use their own direct service rates and commercial relationships; this specification imposes zero agency middleman fees.
+
+> **Independent Standard, Open Markets & Portability:** **Step 0 Airlock** is an independent open-source operational baseline and is **not** affiliated with, sponsored by, or endorsed by Google LLC or any other software vendor. **Google Workspace** is used throughout this document solely as a concrete reference implementation so field specialists have exact, actionable menu paths; the underlying security, governance, and communication principles are vendor-agnostic and built for free, open markets. This specification encourages clean interoperability with trusted third-party platforms (such as Atlassian, Xero, QuickBooks, Sage, MYOB, or industry CRMs) via explicit OAuth allow-listing. Regional examples used here (such as `A$420` or Australian place names) are illustrative reference points—adapt currencies, hourly rates, language conventions, and local tools to suit your jurisdiction.
+
+## What This Document Is, What It Achieves & Compliance Scope
+
+* **What This Document Is:** **Step 0 Airlock** is a practical, vendor-neutral operational starting point and field specification for 10-to-50 person businesses and independent cloud specialists. It is deliberately scoped to the foundational layer—the security perimeter, data hygiene, human sign-off rules, and communication habits required *before* connecting deeper workflows or background automations.
+
+* **What It Achieves:** It moves an SME from ad-hoc, unvetted "shadow AI" habits to a calm, governed cloud baseline in a single structured session—locking down identity and third-party app access, grounding AI lookups in verified company documents, protecting financial ledgers with deterministic firewalls, and establishing honest, low-friction team communication habits ahead of future workflow integration (Volume II).
+
+* **Global AI Policy & Professional Oversight:** This blueprint is a **technical and operational starting point**, not a standalone legal, regulatory, or audit standard. It is designed to be used **in conjunction with whatever relevant AI policies, data-protection laws, and industry regulations apply to your business worldwide** (such as the Australian Privacy Act, GDPR, CCPA, or sector-specific rules). We strongly recommend seeking **qualified professional oversight** (legal, compliance, accounting, or cybersecurity advisors) from the get-go so that compliance remains straightforward as your workflows grow.
+
+## Executive Summary & Dual-Reader Navigation Map
+
+Most 10-to-50 person businesses do not fail at AI because they lack access to frontier models—they fail because they skip **Step 0**. Employees paste client quotes, rosters, or commercial pricing into unvetted personal AI accounts, file versions split across local hard drives and email attachments, and internal email silence breeds quiet resentment.
+
+**Step 0 Airlock** establishes a calm, practical operational baseline—illustrated here using native **Google Workspace** controls (`admin.google.com`, Drive & Shared Drives, Gmail/Docs side-panel Gemini, `NotebookLM`, Workspace Gems, and Sheets), with principles that transfer cleanly to any commercial cloud suite. It locks down the security and data-sovereignty perimeter first, fixes internal communication ergonomics second, and introduces grounded, human-gated AI workflows third—so you can **implement Step 0 and adopt AI with confidence in 2027**.
+
+| Section | Primary Reader | Purpose | Key Artifacts | 
+| ----- | ----- | ----- | ----- | 
+| **Chapter 1** | SME Owner & Ops Lead | Separate corporate tenant data sovereignty from consumer ad-tech and shadow AI habits. | Airlock Mental Model, Shadow AI Amnesty | 
+| **Chapter 2** | SME Owner & Field Tech | Lock down identity, third-party OAuth access, and Drive sharing defaults in 30 minutes. | **30-Minute Admin Lockdown Checklist** | 
+| **Chapter 3** | SME Owner & Ops Lead | Ground AI in verified company sources with citations and zero-leak side-panel habits. | *Veritas Manet* Rule, `NotebookLM` Pilot | 
+| **Chapter 4** | SME Owner & Field Tech | Prevent compound automation errors and protect financial ledgers with human sign-off. | Compound Error Math, Ledger Firewall | 
+| **Chapter 5** | Whole Team | Roll out Tier 1–3 workflows, check-in windows & response SLAs, `[Quick Hold]` triage, and the 90-day freeze. | 3-Tier Value Hierarchy, 90-Day Horizon & Badge | 
+| **Appendix A** | Independent Field Tech | Prepare the client and execute a disciplined 3-hour on-site session with strict scope boundaries. | **Pre-Session Checklist** & **3-Hour Runbook** | 
+| **Appendix B** | Owner, Tech & Advisor | Document exact tenant state, boundary limits, and commercial scope without ambiguity. | **1-Page SOW** & **3-Page Handover Pack** | 
+| **Appendix C** | Field Tech / Self-Audit | Verify mastery via a low-friction 20-question exam requiring 100% with one blind retry. | **20-Question Competency Exam & Key** | 
+| **Appendix D** | Ops Leads & Power Users | Optional shorthand drafting, "Yellow Paper" smoke signals, monthly voice refresh, and anti-deflection norms. | **Email Shorthand Spec & Gem Template** | 
+
+## Chapter 1: The Perimeter, The Airlock Mental Model & Shadow AI Amnesty
+
+### 1.1 Why Businesses Stall Between Hype and Fear
+
+Business owners typically sit in one of two traps: either ignoring AI out of fear of data leaks and compliance missteps, or letting staff experiment ad-hoc on free consumer accounts with zero governance. Meanwhile, independent IT specialists often lack a clean, fixed-scope entry service that respects existing Managed Service Provider (MSP) relationships while delivering immediate operational value.
+
+### 1.2 The Airlock Mental Model
+
+Think of **Step 0 Airlock** as placing a controlled airlock between the open internet and your company's live operations:
+
+* **Consumer Free Tools = Public Street:** Useful for personal curiosity, never a sovereign business vault.
+
+* **Governed Commercial Tenant = Private Airlock:** Your company domain (`@yourbusiness`), protected by commercial data-processing terms, identity controls, and explicit human review before anything leaves the building or touches accounting records.
+
+In the Google Workspace reference implementation, commercial terms (governed by the **Cloud Data Processing Addendum / CDPA**) contractually protect organizational prompts, Drive files, and emails from being used to train public/foundational models or fuel consumer advertising profiles. Equivalent commercial data-protection addenda should be verified if deploying on another cloud suite.
+
+### 1.3 Shadow AI Amnesty (Replacing Secrecy With Governed Rails)
+
+When staff use personal AI accounts to clean up rough emails or meeting notes, they are usually solving real friction in a leadership vacuum. Punitive crackdowns or silent Wi-Fi blocks alone push people onto personal mobile data and keep risky habits hidden.
+
+**The Amnesty Rule:** Declare a clean slate on Day 1—no blame for past workarounds—immediately demonstrate approved, contractually governed tools inside your business tenant (`NotebookLM`, side-panel AI, and approved Gems), and enforce a clear forward rule: **no company data enters personal AI accounts from today forward.**
+
+## Chapter 2: The 30-Minute Admin Lockdown Checklist
+
+Before building any AI workflow, lock the perimeter. A disciplined technician can complete the core tenant hardening inside `admin.google.com` (or equivalent admin console) in roughly **30 minutes** alongside the business owner or authorized administrator.
+
+### 2.1 Five Core Hardening Steps
+
+1. **Enforce Strong 2-Step Verification (2SV) & Phishing-Resistant Sign-In (`Security → Authentication → 2-step verification`):**
+
+   * Require 2-Step Verification across users and prioritize **Passkeys** (cryptographically bound to the real sign-in domain, resisting real-time phishing relays) and **Google Prompts** over fragile legacy SMS habits.
+
+   * Generate **8-digit backup verification codes** for the Super Admin account, print them, and place them inside the **business owner's physical safe** (never inside cloud storage). Set a verified **external, non-domain recovery email** so a domain sign-in issue never creates a circular lockout.
+
+2. **Zero Credential Custody ("Shoulder-Surfing" Rule):**
+
+   * The specialist does **not** take home or store the owner's Super Admin password. Configuration occurs live on the owner's session/device or via a strictly scoped, time-boxed administrative action revoked before departure.
+
+3. **Lock Down Third-Party OAuth App Access (`Security → Access and data control → API controls → Manage Third-Party App Access`):**
+
+   * Restrict unvetted third-party apps and browser extensions from accessing sensitive email and file scopes, while explicitly allow-listing trusted operational integrations (such as Atlassian, Xero, QuickBooks, or approved HR/CRM platforms).
+
+4. **Set Safe File Sharing Defaults (`Apps → Google Workspace → Drive and Docs → Sharing settings`):**
+
+   * Default new link sharing to **Restricted** (only explicitly added/authorized people can open), require deliberate review before external sharing, and use **Shared Drives** with clear role permissions rather than personal "My Drive" sprawl.
+
+5. **Rapid Offboarding Readiness (`Directory → Users`):**
+
+   * Establish a sub-60-second offboarding routine: **Suspend user** (and revoke active sessions/cookies) to cut active access immediately while preserving historical company emails and files.
+
+### 2.2 Quick Reference Verification Table
+
+| Control Area | Target State | Primary Risk Prevented | 
+| ----- | ----- | ----- | 
+| **Super Admin Access** | No shared/stored password; safe-kept 8-digit backup codes + external recovery email | Single-point lockout & unauthorized privilege escalation | 
+| **2-Step Verification** | Passkeys / Prompts enforced; 2SV mandatory | Credential replay & account takeover | 
+| **OAuth & App Scopes** | Unvetted third-party apps blocked; verified business apps explicitly allow-listed | Silent data exfiltration via rogue extensions/bots | 
+| **Drive & Shared Drives** | Restricted default sharing; clean folder/Shared Drive ownership | Accidental link exposure & orphaned files | 
+| **Leaver Protocol** | Suspend + session/cookie revocation in under 60 seconds | Lingering access after staff departure | 
+
+## Chapter 3: Grounded AI & Work Ergonomics (*Veritas Manet*)
+
+### 3.1 The *Veritas Manet* Rule ("Truth Remains")
+
+AI should amplify verified company truth—never invent policy, pricing, or safety rules out of thin air. Every operational lookup or draft must remain traceable to an approved source and an accountable human.
+
+### 3.2 Grounded `NotebookLM` Pilot
+
+During setup, create a dedicated company notebook in **`NotebookLM`** (or an equivalent source-grounded tool) populated with clean, current internal reference documents (e.g., approved price sheets, warranty terms, standard operating procedures, safety guidelines).
+
+* Responses stay anchored to the provided sources and include **clickable inline citations** pointing back to the exact source passage.
+
+* Staff can verify claims in seconds and immediately spot when an answer is missing from company documentation.
+
+### 3.3 Side-Panel Ergonomics Over Copy-Paste Sprawl
+
+Using AI directly inside the **Gmail, Docs, or Sheets side panel** within an authenticated commercial session keeps work inside the governed boundary and avoids copying sensitive client text onto the clipboard or into separate personal browser tabs.
+
+## Chapter 4: Compound Error Math & The Ledger Firewall
+
+### 4.1 Why Chained Probabilistic Steps Fail Without Guardrails
+
+Large language models are probabilistic—they predict plausible tokens rather than executing exact accounting math or legal guarantees. Even if each step in a 5-step chain were $95\%$ reliable, compound reliability across five independent steps is:
+
+$$
+0.95^5 \approx 0.774 \quad (77.4\%)
+$$
+
+Roughly 1 in 4 runs would hit an error somewhere along the chain.
+
+### 4.2 The Ledger & Action Firewall
+
+* **Extract & Classify, Never Auto-Post Ledgers:** Use AI to summarize, extract structured fields, or draft text into a staging area (such as **Google Sheets** or a draft email). Let deterministic software and formulas handle arithmetic and accounting ledgers (such as Xero, QuickBooks, or your accounting system).
+
+* **100% Human Sign-Off:** Any external client quote, invoice, financial posting, or compliance/safety sign-off requires explicit human review and approval before sending or committing.
+
+## Chapter 5: The Post-Airlock Value Hierarchy & 90-Day Horizon
+
+Once the perimeter is locked and grounded lookups are live, adopt workflows in a deliberate sequence—moving from **communication clarity**, to **structured data labeling**, to **team ideation**—while holding back heavy background automation until habits mature.
+
+### 5.1 Tier 1: Communication Clarity, Check-In Windows, Response SLAs & `[Quick Hold]`
+
+Unclear internal email expectations and silent inboxes create unnecessary friction. Pair clear subject-line urgency tags with a predictable check-in floor (for example, 4 set windows across the day, replying earlier whenever time allows) and a fast, honest holding protocol:
+
+| Priority / Tag | Expected Window | Practical Rule | 
+| ----- | ----- | ----- | 
+| **Safety / Stop-Work** | Immediate (Phone Call) | Never bury an active hazard or job stop in email; call directly. | 
+| **`[BLOCKER]`** | Within 2 Hours | A teammate or active job is waiting on a decision to proceed. | 
+| **`[ACTION]`** | Within 24 Business Hours | Standard operational task, approval, or follow-up. | 
+| **`[REVIEW]` / `[FYI]`** | 48 Hours / No Reply Needed | `[FYI]` signals information only—no "Thanks!" reply required. | 
+
+*Optional Signature Check-In Note:* State your predictable check-in rhythm once in a quiet signature line—for example: *"Inbox check-ins: \~8:30am, 12:30pm, 4:00pm, 7:00pm (earlier when between jobs)."*
+
+**The `[Quick Hold]` Protocol (When Thoughtful Bandwidth Isn't Available Yet):**
+When you are onsite, driving, or in deep work and cannot give a proper considered answer right away, avoid leaving the sender in silence *and* avoid sending a long, fake-sounding AI essay. Use AI briefly to pull the core ask and send a short, honest holding receipt (under \~40 words, manually reviewed and sent):
+
+> `[Quick Hold]` Got your note on the **Maitland job variation**. Tied up onsite until **3:30 PM**—I'll review the figures properly then; hold off sending the client quote until 4:00 PM.
+
+*Hard Red Line:* Never use AI-generated replies for HR/payroll/disciplinary matters, interpersonal disputes, or final safety/compliance sign-offs.
+
+### 5.2 Tier 2: Custom Data Integration & Deterministic Labeling
+
+Route inbound inquiries (from a **Google Form** or structured intake) into a **Google Sheet** using **Data Validation dropdowns** for fixed categories (e.g., `Quote | Job Change | Supplier Delay | Warranty | Billing`) and a `Missing Info` check so messy text becomes clean, sortable rows ready for a quick human review before entering operational or accounting tools.
+
+### 5.3 Tier 3: The "One-Shot Steelman" Ideation Game
+
+To prevent loud voices or polished writing styles from dominating problem-solving:
+
+1. Post one specific bottleneck in a **Google Form** and give everyone 3 minutes to submit a raw one-shot idea.
+
+2. Have AI expand each raw entry into a uniform 4-line brief (**Core Mechanism**, **Bottleneck Solved**, **Key Catch/Trade-Off**, **48-Hour Low-Cost Test**) inside a shared **Google Doc** so ideas are judged on merit rather than writing polish.
+
+3. Hold a focused 20-minute team discussion to pick or combine the strongest practical test.
+
+### 5.4 The 90-Day Stabilization Horizon, Self-Check Badge & Volume II (`February 2027`)
+
+Keep workflows **human-triggered** for the first **90 days** after setup. Freeze unnecessary tool churn while the team locks in Drive hygiene, grounded `NotebookLM` lookups, `[Quick Hold]` email habits, and clean Sheet labels.
+
+**90-Day Self-Sufficient Verification & Badge:**
+At Day 90, a business can self-verify a successful run against its Day 1 baseline across four simple checks: (1) Passkeys/2SV, OAuth rules, and safe-kept recovery remain intact; (2) key SOPs/pricing live in canonical cloud files feeding grounded tools; (3) response SLAs / `[Quick Hold]` and manual Tier 1–3 habits are genuinely used; and (4) background automation stayed held back during the 90-day window. Completing that self-check earns a simple self-attested **Step 0 Airlock · 90-Day Self-Sufficient** badge (dated with Day 1 and Day 90)—an honest mark of steady internal habits rather than an external certification.
+
+Once those foundations settle, **Volume II (scheduled for February 2027)** will build on this baseline to explore structured multi-step workflows and connected operational flows.
+
+## Appendix A: Pre-Session Checklist & 3-Hour On-Site Partner Runbook
+
+Designed for an independent cloud specialist delivering a fixed-scope **3-hour** session (illustrative reference rate: **\~A**$420 @ A$**140/hr**; adapt to your local market rate. Any net-new vendor referral reward is separate upside and never alters technical recommendations).
+
+### Pre-Session Client Readiness Checklist (Send 48 Hours Prior)
+
+To keep the 3-hour on-site session focused on configuration and team habits—rather than password resets—confirm these five items with the business owner before arriving:
+
+* **Super Admin Access Verified:** Owner (or authorized admin) can log into `admin.google.com` (or equivalent admin console) live on their own device with 2SV working.
+
+* **License Tier Confirmed:** Verify the active cloud edition in advance so you know whether native side-panel AI features are included or require a tier check.
+
+* **Physical Recovery Ready:** Access to an office printer and the owner's physical safe (for printing and storing 8-digit Super Admin backup codes), plus an external, non-domain recovery email address.
+
+* **3–5 Clean Source Docs Gathered:** Current price list, warranty/terms sheet, core SOPs, or safety guidelines ready in a single folder to seed the pilot grounded notebook.
+
+* **Incumbent MSP Awareness (If Applicable):** Confirm whether an external IT provider manages domain DNS/MX records so boundaries stay clean and no unauthorized routing changes are requested mid-session.
+
+### 3-Hour On-Site Execution Timeline
+
+* **Hour 0:00–0:45 — Perimeter & Admin Lockdown:** Review Super Admin safety/2SV/Passkeys, print/place safe-kept backup codes & external recovery email, audit third-party OAuth apps (allow-listing trusted operational tools), verify Restricted Drive defaults and Shared Drive layout, and confirm the rapid user-suspension offboarding steps.
+
+* **Hour 0:45–1:45 — Grounded Workspace & `NotebookLM` Setup:** Run the Shadow AI Amnesty briefing, set up a pilot `NotebookLM` notebook with verified internal SOPs/price/policy docs, and show side-panel AI usage inside email/docs/sheets without copy-paste leakage.
+
+* **Hour 1:45–2:30 — Tier 1–2 Quick Wins:** Configure check-in windows, `[BLOCKER]`/`[ACTION]`/`[FYI]` habits, and the `[Quick Hold]` template (plus optional Appendix D shorthand for power users), alongside a simple Sheets intake/labeling template with Data Validation dropdowns and human review gates.
+
+* **Hour 2:30–3:00 — Handover Sign-Off & 90-Day Plan:** Walk through the **3-Page As-Built Handover Pack**, confirm the 90-day human-triggered stabilization rule and self-check criteria, and collect owner/specialist sign-off.
+
+## Appendix B: 1-Page Statement of Work (SOW) & 3-Page As-Built Handover Pack
+
+### B.1 One-Page Statement of Work (`SOW`)
+
+* **Engagement Scope:** Fixed 3-hour **Step 0 Airlock** configuration, foundational staff walkthrough, and as-built handover.
+
+* **Fee:** `[Local Fixed Fee — e.g., A$420 for 3 hours @ A$140/hr; tax/terms as stated on quote/invoice]`. Standalone fee applies regardless of whether any vendor referral reward applies.
+
+* **Non-Compete & Infrastructure Boundary:** Specialist does **not** alter domain registrar DNS/MX/SPF/DKIM routing managed by an incumbent MSP without explicit prior coordination and written scope; Specialist provides **no** ongoing managed service monitoring unless separately contracted.
+
+* **No Legal/Audit Certification:** Technical configuration baseline only; does **not** constitute legal advice or formal statutory/ISO audit certification. Clients are advised to pair this baseline with qualified legal, accounting, or compliance oversight.
+
+### B.2 Three-Page As-Built Handover Pack Structure
+
+* **Page 1 — Tenant & Security Snapshot:** Domain, primary license tier, 2SV/Passkey status, OAuth allow-list summary, file sharing default, and offboarding checklist confirmation (no passwords recorded).
+
+* **Page 2 — Perimeter & Liability Boundaries:** Explicit statement of what cloud account controls cover vs. what requires local device security, physical access controls, accounting software controls, and internal HR/Shadow AI policies (plus external recovery/safe-kept backup code reminder).
+
+* **Page 3 — Workflows, `[Quick Hold]` & 90-Day Roadmap:** Summary of pilot grounded notebook sources, check-in windows, Tier 1 response SLAs & `[Quick Hold]` rule, Tier 2 Sheet labels, and the 90-day stabilization & self-check plan.
+
+## Appendix C: Step 0 Airlock Competency Exam (`v1.1` — Low-Friction Format)
+
+### Exam Rules: 100% Pass Bar + One Blind Retry
+
+* **Passing Requirement:** **20 / 20 (100%)** is required to earn **Step 0 Airlock Verified** status.
+
+* **The One Blind Correction Rule:** If you finish with **19 / 20**, you get **one single correction attempt**—**without being told which question number was wrong**. You must audit your own answers against the blueprint, spot the single mismatch yourself, and submit one updated answer (`Q# = Option`).
+
+* **Why Low-Friction Options:** Each question uses **two clear, direct options (`A` or `B`)** with plausible real-world trade-offs, testing technical judgment without four-way visual clutter.
+
+### Questions 1–20
+
+ 1. **Frontline 2-Step Verification:** Why prioritize Passkeys and Prompts over SMS 6-digit codes alone?
+
+    * **A)** Require SMS 6-digit codes as the primary standard because they work across every handset without needing device setup.
+
+    * **B)** Prioritize Passkeys and Prompts because Passkeys bind cryptographically to the genuine sign-in domain and resist real-time phishing relays.
+
+ 2. **Super Admin Password Custody:** The owner offers their Super Admin password so you can finish setup tonight and handle any quick tweaks tomorrow. What do you do?
+
+    * **A)** Store the password temporarily in your encrypted password manager for 7 days to support follow-up fixes, then delete it.
+
+    * **B)** Decline credential custody; perform setup live on the owner's session/device or via strictly scoped, time-boxed access revoked before departure.
+
+ 3. **Super Admin Backup Codes & Recovery:** Where should the 8-digit backup codes and recovery email be placed?
+
+    * **A)** Print the 8-digit backup codes for the owner's physical safe (never inside cloud storage) and set a secured external recovery email outside the company domain.
+
+    * **B)** Save the 8-digit backup codes inside a Restricted "Admin Only" cloud folder and link a secondary `@yourbusiness` admin address as recovery.
+
+ 4. **Third-Party OAuth Apps:** Staff have connected unvetted browser extensions and AI bots to their work accounts. How do you address this?
+
+    * **A)** Leave third-party app access open by default so staff workflows are not interrupted, and schedule a manual review once a year.
+
+    * **B)** Restrict unvetted third-party app access in `API controls` while explicitly allow-listing verified operational integrations (such as Atlassian, Xero, or QuickBooks).
+
+ 5. **Rapid Offboarding:** An employee leaves abruptly and you need to cut active access fast without losing company records. What is the right move?
+
+    * **A)** Suspend the user account (and revoke active sessions/cookies) so active access stops in under 60 seconds while email and file history remain intact.
+
+    * **B)** Delete the user account immediately and use the file transfer prompt so the license is freed up on the spot.
+
+ 6. **Commercial Data Protection (CDPA):** How does a commercial cloud tenant protect company data compared to free consumer accounts?
+
+    * **A)** Commercial terms (such as a CDPA) contractually bar customer data from public model training or consumer ad profiling.
+
+    * **B)** Commercial tenants only bar public model training if the Super Admin manually renews an opt-out setting in the admin console each quarter.
+
+ 7. **File Permissions & AI:** A staff member has no access to a *Restricted* HR folder. Can they pull its contents through native side-panel AI?
+
+    * **A)** Yes—if they ask a broad company-wide question, AI can surface high-level summaries from Restricted folders without showing the source files.
+
+    * **B)** No—permissions follow the signed-in user's access rights, so files inside a Restricted folder remain invisible to them.
+
+ 8. **Default Link Sharing:** What is the safest baseline default for new file links?
+
+    * **A)** Default new links to **Restricted** (only explicitly added/authorized people can open), requiring deliberate action for broader sharing.
+
+    * **B)** Default new links to "Anyone in the organisation with the link" to avoid internal access requests, while restricting external links only.
+
+ 9. **Canonical Cloud Files:** Why keep live SOPs and price sheets in native cloud Docs/Sheets/Shared Drives rather than local desktop copies?
+
+    * **A)** Keep a local master copy on the owner's desktop and upload fresh PDFs weekly so staff cannot accidentally edit the master file.
+
+    * **B)** Maintain single canonical cloud files in Shared Drives so teams and grounded AI reference current truth without version sprawl.
+
+10. **Side-Panel vs. External Tab:** Why use the native side panel inside email/docs/sheets rather than pasting into a separate consumer browser tab?
+
+    * **A)** Pasting client text into a separate consumer AI tab is equally safe as long as you turn off chat history in that browser.
+
+    * **B)** Staying inside the authenticated commercial session avoids copy-paste leakage and keeps work inside the contractually governed boundary.
+
+11. **`NotebookLM` Grounding:** Why start daily knowledge lookups with a source-grounded notebook?
+
+    * **A)** Answers stay anchored to uploaded company sources with clickable inline citations so staff can verify claims and spot documentation gaps fast.
+
+    * **B)** It automatically cross-checks your uploaded price sheets against live supplier websites to guarantee pricing stays current.
+
+12. **Compound Error Math & Ledgers:** Why should AI not directly post invoices or run unreviewed accounting math in a multi-step chain?
+
+    * **A)** Even at $95\%$ per-step reliability, a 5-step chain drops to $\approx 77.4\%$, so AI should stage/extract while deterministic software and human sign-off govern ledgers and external sends.
+
+    * **B)** A 5-step chain at $95\%$ per-step reliability stays near $95\%$ overall, making it safe to auto-post routine low-value invoices without human review.
+
+13. **`[Quick Hold]` Protocol:** You are onsite until 3:30 PM and receive an `[ACTION]` email needing a thoughtful reply. What should you do?
+
+    * **A)** Have AI draft a thorough, polished 3-paragraph interim explanation so the sender feels fully answered until you return to the office.
+
+    * **B)** Send a short, honest `[Quick Hold]` receipt (under \~40 words, manually reviewed) stating when you will properly reply and any interim hold.
+
+14. **Sheets Taxonomy & Labels:** Why use fixed Data Validation dropdown categories in a triage Sheet?
+
+    * **A)** Fixed categories and a `Missing Info` check keep inbound entries consistent and sortable before human review and entry into operational tools.
+
+    * **B)** Freeform text tags capture more nuance, and AI can reliably normalize spelling variations later during monthly reporting.
+
+15. **One-Shot Steelman & 90-Day Freeze:** Why format raw team ideas into a uniform 4-line brief and hold off background automation for 90 days?
+
+    * **A)** Turn on light background automations in Week 2 so staff see immediate time savings while still learning file hygiene and `[Quick Hold]` habits.
+
+    * **B)** Equalizing format reduces articulation bias in team debate, while a 90-day human-triggered window cements core habits first.
+
+16. **Incumbent MSP & DNS/MX:** A client asks you mid-session to tweak SPF/DKIM or MX records managed by their existing MSP. What do you do?
+
+    * **A)** Update the records during the 3-hour session as a quick goodwill gesture, then email the incumbent MSP afterward to let them know.
+
+    * **B)** Stay within your scoped boundary—document the request and coordinate with the incumbent MSP rather than making unauthorized DNS/MX changes.
+
+17. **Handover Page 2 Boundaries:** Why does Page 2 of the Handover Pack explicitly state perimeter limits?
+
+    * **A)** Cloud account controls do not cover unlocked physical devices, local malware, accounting software controls, or manual copying onto personal phones.
+
+    * **B)** Once 2SV and OAuth controls are enabled, Page 2 certifies that the tenant is protected against local device theft and personal phone copying.
+
+18. **Zero Referral Bounty Integrity:** An existing cloud client books your fixed-scope session and generates no new-customer referral payout. How do you deliver it?
+
+    * **A)** Deliver the full 3-hour session and handover pack for your stated service fee—referral rewards are strictly net-new upside and never alter technical advice.
+
+    * **B)** Recommend spinning up a fresh secondary domain so the engagement qualifies for a net-new referral payout that offsets your time.
+
+19. **Shadow AI Amnesty Execution:** Staff admit pasting rough notes into personal AI tools. How do you handle it?
+
+    * **A)** Quietly block consumer AI domains on the office router first, then ask staff who has been using them to address non-compliance directly.
+
+    * **B)** Declare clean-slate amnesty on Day 1, demonstrate approved governed tools live, and set a clear forward rule against personal AI use for company data.
+
+20. **Invoice & Compliance Wording:** An owner asks you to write *"Aligned with all privacy laws and ISO security standards"* on the invoice for their insurer. How do you respond?
+
+    * **A)** Decline legal/ISO certification wording and state clearly that the engagement is a point-in-time technical configuration baseline, not legal or audit certification.
+
+    * **B)** Add the wording to the invoice so the client can forward it directly to their cyber insurer as formal proof of compliance.
+
+### Answer Key (`1–20`)
+
+`1: B` • `2: B` • `3: A` • `4: B` • `5: A` • `6: A` • `7: B` • `8: A` • `9: B` • `10: B` • `11: A` • `12: A` • `13: B` • `14: A` • `15: B` • `16: B` • `17: A` • `18: A` • `19: B` • `20: A`
+
+## Appendix D: Optional Operational Email Shorthand & The "Smoke Signal" Rule
+
+**Core Principle (Opt-In — "Each to Their Own"):** Use `/commands` to trigger the tool, `[TAGS]` to signal urgency, and a visual **"Yellow Paper" cue** to signal intent. Shorthand is strictly for routine operational traffic (logistics, handovers, holding receipts). High-stakes client relationships, negotiations, and sensitive conversations remain **100% human-curated**.
+
+### D.1 The "Yellow Paper" (Smoke Signal) Convention
+
+To prevent relational dissonance—where a recipient wonders whether they are reading *you* or an AI—routine shorthand-assisted operational emails carry an honest, unmistakable visual cue (like a yellow sticky note or site docket):
+
+* **Simple Marker (Dark-Mode Safe):** Start the top line with `🟨 Ops Signal` (or `🟨 Quick Hold`) so both sender and recipient know it is a fast, structured operational update rather than a sit-down letter.
+
+* **Best Boundary:** Use the smoke signal freely internally and with warm, repeat suppliers/clients who know your workflow; keep cold prospects and high-stakes client emails plain and 100% human-written.
+
+### D.2 The Anti-Deflection Rule (Precision Tool, Not a Shield)
+
+Fast acknowledgment tools can accidentally turn into polite avoidance if left unchecked. Keep two simple team norms:
+
+1. **One-Hold Limit:** A `[Quick Hold]` buys *one* honest window to get off the tools and think—never a second delay on the same thread. If you miss your own callback window, pick up the phone.
+
+2. **No Yellow Paper for Friction:** The moment a thread carries frustration, confusion, pushback, or a third back-and-forth, drop the shorthand and switch to a direct phone call or a proper human reply.
+
+### D.3 The 5-Digit Dial (`/XXXXX`) & Quick Commands
+
+Inside an authenticated custom assistant (such as a Workspace Gem), staff can use simple `/word` triggers (`/ask`, `/update`, `/quote`, `/hold`, `/reply`) or the orthogonal 5-digit dial:
+
+| Position | Dial | Options | 
+| ----- | ----- | ----- | 
+| **1st digit** | **Schema** | `1` Ask/Decision · `2` Update/Handover · `3` Quote/Scope · `4` `[Quick Hold]` · `5` Resolve/Redirect | 
+| **2nd digit** | **Tone** | `1` Internal casual · `2` Direct/Ops · `3` Warm client · `4` Firm/Boundary (`0` = auto) | 
+| **3rd digit** | **Tag** | `1` `[BLOCKER]` · `2` `[ACTION]` · `3` `[FYI]`/`[REVIEW]` · `4` `[Quick Hold]` / clean external (`0` = auto) | 
+| **4th digit** | **Length** | `1` Ultra-short (<40 words) · `2` Standard scannable · `3` Structured bullets (`0` = auto) | 
+| **5th digit** | **Close** | `1` No reply needed · `2` Follow-up at `[Time]` · `3` Reply to approve · `4` Call if urgent (`0` = auto) | 
+
+### D.4 The Monthly Manual Refresh (Preserving Authorship)
+
+Do **not** rely on automated randomization to disguise templates. Instead, treat your **Voice Bank** as a **5-minute manual task on the 1st of each month**:
+
+* Open your assistant instructions and rewrite 3–4 openers, transitions, and sign-offs in your own current phrasing.
+
+* This keeps routine communication from turning robotic while ensuring *you* remain the deliberate author of the outcomes you instigate and control.
+
+### D.5 Copy-Paste Master Assistant Instructions
+
+> **You are the operational email shorthand assistant for `[BUSINESS NAME]`.**
+> Turn brief `/commands` + raw notes into clean, human-sounding drafts ready for manual review.
+>
+> **Trigger Modes:**
+>
+> * **Quick Commands:** `/ask` (1), `/update` (2), `/quote` (3), `/hold` (4), `/reply` (5)
+>
+> * **5-Digit Dial (`/XXXXX`):**
+>
+>   * `1` = Schema (`1`: Ask, `2`: Update, `3`: Quote, `4`: Quick Hold, `5`: Resolve/Redirect)
+>
+>   * `2` = Tone (`1`: Casual, `2`: Direct/Ops, `3`: Warm client, `4`: Firm/Boundary, `0`: Auto)
+>
+>   * `3` = Tag (`1`: `[BLOCKER]`, `2`: `[ACTION]`, `3`: `[FYI]`/`[REVIEW]`, `4`: `[Quick Hold]`/External, `0`: Auto)
+>
+>   * `4` = Length (`1`: <40 words, `2`: Scannable, `3`: Bullets, `0`: Auto)
+>
+>   * `5` = Close (`1`: No reply, `2`: Follow-up at `[Time]`, `3`: Approve, `4`: Call if urgent, `0`: Auto)
+>
+> **Rules:**
+>
+> * Mark routine operational drafts with `🟨` at the start of the body (Smoke Signal cue) unless specified otherwise.
+>
+> * Write in `[Local Language / Plain English]` using the Monthly Voice Bank below. Never sound corporate or "AI-polished."
+>
+> * Never invent prices, dates, or commitments; insert `[FILL IN]` for missing facts.
+>
+> * **Hard Red Lines:** Decline to draft HR/disciplinary notes, payroll disputes, interpersonal conflict, or final safety/compliance sign-offs.
+>
+> * **Anti-Deflection Reminder:** If the notes indicate a second delay on the same thread or active client friction, remind the user to call or write directly instead.
+>
+> * Output Subject + Body for 100% human review before sending.
+>
+> **Monthly Voice Bank (Manually refreshed on: `[DD/MM/YYYY]`):**
+>
+> * **Openers:** `["Hi [Name],", "Hey [Name],", "Morning/Afternoon [Name],"]`
+>
+> * **Transitions:** `["Just flagging", "Quick heads-up on", "Got your note on"]`
+>
+> * **Sign-offs:** `["Cheers,", "Thanks,", "Appreciate it,"]`
