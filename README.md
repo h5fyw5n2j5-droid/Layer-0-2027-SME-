@@ -1,10 +1,10 @@
-# Layer-0-2027-SME-
-
 # Step 0 Airlock: SME AI Modernization Blueprint (`v1.1`)
 
 **Implement Step 0 and Adopt AI With Confidence — 2027**
 
 **Open-Source Standard (`CC BY 4.0`)** • **Vendor-Neutral Operational Starting Point** • **Zero Middleman Fees**
+
+> **AI Authorship Disclaimer:** The final text of this repository and its accompanying templates was generated using **Gemini Carbon**, directed, reviewed, and structured by the author. It is shared openly as a practical community starting point—please review, adapt, and verify all technical and compliance details against your own operational needs.
 
 ## Why Step 0?
 
@@ -28,11 +28,13 @@ Before a business ever touches background automations or AI agents, the day-to-d
 
 * **SME Owners & Operations Leads:** Read **Chapters 1–5** of the full blueprint to establish your security baseline, Shadow AI Amnesty, grounded lookup pilot, and 90-day stabilization plan.
 
-* **Independent Field Specialists & Consultants:** Use **Appendices A–D** for a complete, royalty-free delivery kit—including a **Pre-Session Readiness Checklist**, **3-Hour On-Site Runbook**, **1-Page SOW**, **3-Page As-Built Handover Pack**, a **20-Question Competency Exam** (100% pass bar + one blind retry), and an optional **Email Shorthand Spec**.
+* **Independent Field Specialists & Consultants:** Use **Appendices A–D** for a complete, royalty-free delivery kit—including a **Pre-Session Readiness Checklist**, **3-Hour On-Site Runbook**, **1-Page SOW**, **3-Page As-Built Handover Pack**, a **20-Question Scenario Competency Exam + Reinforcement Drills** (100% pass bar + one blind retry), and an optional **Email Shorthand Spec**.
 
 ## Repository Contents
 
 * [**`step_0_airlock_sme_ai_modernization_blueprint_v1_1.md`**](./step_0_airlock_sme_ai_modernization_blueprint_v1_1.md) — The complete `v1.1` operational specification, field runbook, templates, and exam.
+
+* [**`/test/competency_exam_and_reinforcement_drills.md`**](./test/competency_exam_and_reinforcement_drills.md) — Standalone 20-question high-difficulty scenario exam, reinforcement micro-drills for missed items, and answer key.
 
 * **`LICENSE`** — Creative Commons Attribution 4.0 International (`CC BY 4.0`).
 
